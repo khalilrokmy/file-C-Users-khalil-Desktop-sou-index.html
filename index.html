@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human AI RH - L'intelligence artificielle au service de l'humain</title>
+    <meta name="description" content="Découvrez Human AI RH, la plateforme révolutionnaire de collaboration intelligente entre l'IA et les professionnels des ressources humaines. Augmentez l'empathie grâce aux données.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo" id="logo-nav">
+                <div class="logo-icon">
+                    <div class="logo-dot-ai"></div>
+                    <div class="logo-dot-human"></div>
+                </div>
+                <span>Human AI <span class="gradient-text">RH</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#demo" class="nav-link">Nova IA</a>
+                <a href="#dashboard" class="nav-link">Simulateur</a>
+                <a href="#benefices" class="nav-link">Bénéfices</a>
+                <a href="#ethique" class="nav-link">Éthique</a>
+            </nav>
+            
+            <a href="#demo" class="btn btn-primary" id="cta-nav">Essayer la démo</a>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <span class="hero-tag">Le Futur des RH</span>
+                <h1 class="hero-title">L'alliance de l'IA et de <span class="gradient-text">l'empathie humaine</span>.</h1>
+                <p class="hero-description">
+                    Human AI RH est une plateforme d'intelligence augmentée qui assiste les professionnels des ressources humaines. Libérez-vous des tâches répétitives pour vous recentrer sur ce qui compte vraiment : l'écoute, le dialogue et le développement des collaborateurs.
+                </p>
+                <div class="hero-actions">
+                    <a href="#demo" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Lancer la démo
+                    </a>
+                    <a href="#vision" class="btn btn-secondary">Découvrir la vision</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="visual-container">
+                    <div class="pulsing-sphere sphere-1"></div>
+                    <div class="pulsing-sphere sphere-2"></div>
+                    
+                    <svg class="connection-lines" id="connection-lines">
+                        <line x1="20%" y1="15%" x2="50%" y2="50%" />
+                        <line x1="15%" y1="85%" x2="50%" y2="50%" />
+                        <line x1="80%" y1="15%" x2="50%" y2="50%" />
+                        <line x1="85%" y1="85%" x2="50%" y2="50%" />
+                        <line x1="20%" y1="15%" x2="15%" y2="85%" />
+                        <line x1="80%" y1="15%" x2="85%" y2="85%" />
+                    </svg>
+                    
+                    <!-- AI nodes (Left) -->
+                    <div class="node node-ai-1" title="Analyse de données">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-ai)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                    </div>
+                    <div class="node node-ai-2" title="Algorithme d'Ethique">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-ai)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    
+                    <!-- Human nodes (Right) -->
+                    <div class="node node-human-1" title="Empathie & Dialogue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-human)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                        </svg>
+                    </div>
+                    <div class="node node-human-2" title="Décision Stratégique">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-human)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    
+                    <!-- Core Integration Node (Center) -->
+                    <div class="node node-center" title="Human AI Collaboration">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISION SECTION -->
+    <section class="section" id="vision">
+        <div class="section-header">
+            <span class="hero-tag">Notre Philosophie</span>
+            <h2 class="section-title">Une IA au service de l'Humain</h2>
+            <p class="section-subtitle">Comment intégrer l'intelligence artificielle sans perdre la dimension humaine ? Nous pensons que l'IA doit être un amplificateur d'empathie, pas un substitut.</p>
+        </div>
+        
+        <div class="ethics-layout">
+            <div class="ethics-content">
+                <h3>Une collaboration intelligente</h3>
+                <p>Dans l'environnement de travail de demain, la valeur ajoutée des RH résidera dans les relations interpersonnelles, le mentorat et la culture d'entreprise. Notre plateforme délègue à l'IA les analyses statistiques complexes et la détection de tendances, vous restituant du temps précieux.</p>
+                <div class="ethics-quote">
+                    « L'intelligence artificielle n'a pas vocation à remplacer le manager, mais à le libérer des tâches transactionnelles pour qu'il redevienne un manager-coach, centré sur la relation humaine. »
+                    <span class="quote-author">Inspiré de Chevalier & Dejoux</span>
+                </div>
+            </div>
+            
+            <div class="ethics-illustration">
+                <div class="model-comparison">
+                    <div class="model-row model-row-ai">
+                        <div class="model-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <div class="model-info">
+                            <h4>Rôle de l'IA : La puissance analytique</h4>
+                            <p>Agrégation des feedbacks, détection précoce du stress professionnel, aide à la personnalisation des parcours de formation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="model-row model-row-human">
+                        <div class="model-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                        <div class="model-info">
+                            <h4>Rôle de l'Humain : Le discernement & l'empathie</h4>
+                            <p>Interprétation du contexte individuel, dialogue ouvert, validation éthique finale et accompagnement émotionnel.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEMO CENTER (AVATAR VIDEO PLAYER) -->
+    <section class="section" id="demo">
+        <div class="section-header">
+            <span class="hero-tag">Démonstration</span>
+            <h2 class="section-title">Rencontrez Nova, votre Assistante IA RH</h2>
+            <p class="section-subtitle">Découvrez concrètement comment fonctionne notre solution de collaboration intelligente étape par étape.</p>
+        </div>
+        
+        <div class="demo-container">
+            <!-- Simulated Video Player -->
+            <div class="glass-card video-player-card" id="demo-player">
+                <div class="video-screen">
+                    <div class="scanline"></div>
+                    <div class="hud-tag">
+                        <div class="hud-indicator" id="hud-indicator"></div>
+                        <span>Nova Assistant <span id="hud-status">STANDBY</span></span>
+                    </div>
+                    
+                    <!-- Avatar image wrapper -->
+                    <div class="avatar-container" id="avatar-container">
+                        <div class="avatar-glow"></div>
+                        <div class="avatar-image-wrapper">
+                            <div class="avatar-face">
+                                <div class="avatar-ear left"></div>
+                                <div class="avatar-ear right"></div>
+                                <div class="avatar-eye left"></div>
+                                <div class="avatar-eye right"></div>
+                                <div class="avatar-nose"></div>
+                                <div class="avatar-mouth" id="avatar-mouth"></div>
+                            </div>
+                            <div class="avatar-shoulders"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sound / Waveform Simulator -->
+                    <div class="voice-wave" id="voice-wave">
+                        <div class="wave-bar" style="height: 10px;"></div>
+                        <div class="wave-bar" style="height: 15px;"></div>
+                        <div class="wave-bar" style="height: 24px;"></div>
+                        <div class="wave-bar" style="height: 8px;"></div>
+                        <div class="wave-bar" style="height: 18px;"></div>
+                        <div class="wave-bar" style="height: 12px;"></div>
+                        <div class="wave-bar" style="height: 20px;"></div>
+                        <div class="wave-bar" style="height: 10px;"></div>
+                    </div>
+                    
+                </div>
+                
+                <!-- Video Controls -->
+                <div class="video-controls">
+                    <button class="play-btn" id="play-btn" aria-label="Play Demo">
+                        <svg id="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                    </button>
+                    <button class="mute-btn" id="mute-btn" aria-label="Mute/Unmute Demo">
+                        <svg id="mute-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                        </svg>
+                    </button>
+                    <div class="progress-bar-container" id="progress-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    <div class="video-time" id="video-time">0:00 / 0:50</div>
+                </div>
+            </div>
+            
+            <!-- Steps walkthrough list -->
+            <div class="steps-panel">
+                <div class="step-card active" data-step="0" data-time="0">
+                    <div class="step-badge">1</div>
+                    <div class="step-info">
+                        <h4 class="step-title">Collecte des Données RH</h4>
+                        <p class="step-desc">Agrégation chiffrée, éthique et anonymisée des feedbacks, entretiens annuels et indicateurs de charge de travail.</p>
+                    </div>
+                </div>
+                <div class="step-card" data-step="1" data-time="10">
+                    <div class="step-badge">2</div>
+                    <div class="step-info">
+                        <h4 class="step-title">Analyse des Informations par l'IA</h4>
+                        <p class="step-desc">Identification automatique des signaux faibles (risques d'épuisement, baisse d'engagement) et des opportunités de mobilité.</p>
+                    </div>
+                </div>
+                <div class="step-card" data-step="2" data-time="20">
+                    <div class="step-badge">3</div>
+                    <div class="step-info">
+                        <h4 class="step-title">Génération de Recommandations</h4>
+                        <p class="step-desc">Proposition d'actions sur mesure : plans de formation personnalisés, aménagements de poste ou entretiens de soutien.</p>
+                    </div>
+                </div>
+                <div class="step-card" data-step="3" data-time="30">
+                    <div class="step-badge">4</div>
+                    <div class="step-info">
+                        <h4 class="step-title">Validation par les Responsables RH</h4>
+                        <p class="step-desc">L'IA ne prend pas de décision. Le responsable RH arbitre, ajuste en fonction de son empathie et valide le plan final.</p>
+                    </div>
+                </div>
+                <div class="step-card" data-step="4" data-time="40">
+                    <div class="step-badge">5</div>
+                    <div class="step-info">
+                        <h4 class="step-title">Suivi des Résultats</h4>
+                        <p class="step-desc">Évaluation continue de l'impact des mesures sur le climat d'équipe, l'engagement et le bien-être du collaborateur.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE DASHBOARD SIMULATOR -->
+    <section class="section" id="dashboard">
+        <div class="section-header">
+            <span class="hero-tag">Expérimentation</span>
+            <h2 class="section-title">Prenez les Commandes du Simulateur RH</h2>
+            <p class="section-subtitle">Faites l'expérience du concept "Human-in-the-loop" (l'humain dans la boucle). Ajustez les curseurs et validez la décision.</p>
+        </div>
+        
+        <div class="glass-card dashboard-card">
+            <div class="dashboard-layout">
+                <!-- Dashboard Sidebar -->
+                <aside class="dashboard-sidebar">
+                    <div class="db-brand">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-human)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <span>Human Portal</span>
+                    </div>
+                    <ul class="db-menu">
+                        <li class="db-menu-item active">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            Décisions
+                        </li>
+                        <li class="db-menu-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            Équipe (12)
+                        </li>
+                        <li class="db-menu-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                            Climat Social
+                        </li>
+                    </ul>
+                </aside>
+                
+                <!-- Dashboard Main Panel -->
+                <main class="dashboard-main">
+                    <div class="db-header">
+                        <h3 class="db-title">Cas n°402 - Recommandation Prioritaire</h3>
+                        <span class="db-status-pill">En attente de validation</span>
+                    </div>
+                    
+                    <div class="db-grid">
+                        <!-- Employee dossier and AI analysis -->
+                        <div class="employee-case">
+                            <div class="emp-header">
+                                <div class="emp-avatar">TD</div>
+                                <div class="emp-details">
+                                    <h4>Thomas Dunant</h4>
+                                    <p>Lead Developer • Ancienneté : 3 ans</p>
+                                </div>
+                            </div>
+                            
+                            <div class="case-stats">
+                                <div class="stat-box">
+                                    <span>Risque de départ (IA)</span>
+                                    <span style="color: var(--color-human); font-weight: 800;">82% (Très Élevé)</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span>Dernière formation</span>
+                                    <span>Il y a 18 mois</span>
+                                </div>
+                            </div>
+                            
+                            <div class="ai-recommendation-panel">
+                                <span class="ai-rec-title">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon></svg>
+                                    Recommandation de Nova IA :
+                                </span>
+                                <p class="ai-rec-text">
+                                    Thomas présente un risque d'attrition suite à une stagnation de compétences techniques. Je suggère d'activer un plan de montée en compétences : **Formation Management & Agilité** (Budget estimé : 4 500 €) et l'octroi de **2 jours de télétravail** pour améliorer l'équilibre vie pro/perso.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Interactive control cockpit (Human decision input) -->
+                        <div class="decision-panel">
+                            <h4>Cockpit de Décision Humaine</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary);">Le rôle du manager RH est d'ajuster la froideur des chiffres grâce à son empathie situationnelle.</p>
+                            
+                            <div class="slider-group slider-group-ai">
+                                <div class="slider-label">
+                                    <span>Facteur de Confiance des Données (IA)</span>
+                                    <span class="slider-value" id="val-conf">90%</span>
+                                </div>
+                                <input type="range" class="custom-range" id="slider-conf" min="50" max="100" value="90">
+                            </div>
+                            
+                            <div class="slider-group">
+                                <div class="slider-label">
+                                    <span>Indice d'Écoute Empathique (Humain)</span>
+                                    <span class="slider-value" id="val-emp" style="color: var(--color-human);">50%</span>
+                                </div>
+                                <input type="range" class="custom-range" id="slider-emp" min="0" max="100" value="50">
+                                <p id="empathy-feedback" style="font-size: 0.78rem; color: var(--text-muted); font-style: italic;">
+                                    Ajustez pour ajouter votre ressenti suite à votre entretien café avec Thomas.
+                                </p>
+                            </div>
+                            
+                            <div class="slider-group">
+                                <div class="slider-label">
+                                    <span>Budget Formation Alloué</span>
+                                    <span class="slider-value" id="val-budget">4 500 €</span>
+                                </div>
+                                <input type="range" class="custom-range" id="slider-budget" min="1000" max="10000" step="500" value="4500">
+                            </div>
+                            
+                            <div class="decision-actions">
+                                <button class="btn btn-primary" id="btn-validate-decision">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    Valider et Appliquer la Décision
+                                </button>
+                            </div>
+                            
+                            <!-- Hidden success container -->
+                            <div class="decision-success-message" id="success-alert">
+                                <div class="success-icon-wrap">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                </div>
+                                <div class="success-info">
+                                    <h5>Plan d'Action Approuvé !</h5>
+                                    <p id="success-alert-text">Thomas a été inscrit à sa formation. Risque de départ abaissé à 15%.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="section" id="benefices">
+        <div class="section-header">
+            <span class="hero-tag">Les Atouts</span>
+            <h2 class="section-title">Les Bénéfices d'une Solution Mixte</h2>
+            <p class="section-subtitle">Découvrez l'impact concret de la collaboration intelligente sur votre organisation et vos équipes.</p>
+        </div>
+        
+        <div class="features-grid">
+            <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <h3>Gain de Temps Majeur</h3>
+                <p>Réduction drastique du traitement manuel des données. Libère jusqu'à 40% du temps des équipes RH pour des entretiens de coaching à haute valeur relationnelle.</p>
+            </div>
+            
+            <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                </div>
+                <h3>Réduction Éthique des Biais</h3>
+                <p>L'IA analyse sur des critères factuels et objectifs. Ses algorithmes sont audités continuellement pour assurer la neutralité de genre, d'âge et d'origine.</p>
+            </div>
+            
+            <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </div>
+                <h3>Expérience Collaborateur</h3>
+                <p>Chaque collaborateur bénéficie de suggestions de carrière, de mentorat et de formation adaptées précisément à son rythme et à ses aspirations.</p>
+            </div>
+            
+            <div class="glass-card feature-card">
+                <div class="feature-icon-wrapper">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                </div>
+                <h3>Transparence Totale</h3>
+                <p>Chaque recommandation générée par Nova est expliquée de manière limpide. Les indicateurs décisionnels sont partagés ouvertement avec les collaborateurs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETHICS & THEORETICAL FRAMEWORK (CHEVALIER & DEJOUX) -->
+    <section class="section" id="ethique">
+        <div class="section-header">
+            <span class="hero-tag">Cadre Théorique</span>
+            <h2 class="section-title">Fondements Scientifiques & Éthiques</h2>
+            <p class="section-subtitle">Notre outil est ancré dans les dernières recherches académiques sur le futur du travail et le management des compétences.</p>
+        </div>
+        
+        <div class="glass-card" style="padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+            <div>
+                <h3 style="margin-bottom: 16px; font-size: 1.5rem;">L'alignement Chevalier & Dejoux</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                    Dans leurs travaux sur la transformation des métiers, Chevalier et Dejoux mettent en évidence un défi majeur : face au déploiement massif de l'IA, le risque d'une déshumanisation des relations de travail est réel.
+                </p>
+                <p style="color: var(--text-secondary); margin-bottom: 20px;">
+                    La réponse réside dans la <strong>complémentarité</strong>. Notre solution incarne ce modèle en n'attribuant à l'IA aucun pouvoir de décision autonome. L'IA structure et suggère, tandis que le gestionnaire RH apporte la subtilité de l'intelligence émotionnelle, l'appréciation du climat non-dit, et le sens éthique.
+                </p>
+                <a href="https://www.cairn.info" target="_blank" class="btn btn-secondary" style="font-size: 0.85rem;">Consulter l'article de référence</a>
+            </div>
+            
+            <div style="background: rgba(255, 255, 255, 0.01); border: 1px solid var(--border-color); padding: 24px; border-radius: var(--radius-md);">
+                <h4 style="margin-bottom: 16px; color: var(--color-human);">Les 3 Piliers de notre Engagement :</h4>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+                    <li style="display: flex; gap: 12px; font-size: 0.9rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <div>
+                            <strong>Human-in-the-Loop :</strong> Une action RH ne peut être déclenchée que par une action de clic et de signature d'un gestionnaire humain qualifié.
+                        </div>
+                    </li>
+                    <li style="display: flex; gap: 12px; font-size: 0.9rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <div>
+                            <strong>Explicabilité algorithmique :</strong> Pas d'effet "boîte noire". Chaque variable d'influence est reportée sur le tableau de bord décisionnel.
+                        </div>
+                    </li>
+                    <li style="display: flex; gap: 12px; font-size: 0.9rem;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <div>
+                            <strong>Droit à la déconnexion des données :</strong> Protection absolue du secret professionnel et des données personnelles sensibles des collaborateurs.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <div class="logo-dot-ai"></div>
+                            <div class="logo-dot-human"></div>
+                        </div>
+                        <span>Human AI RH</span>
+                    </a>
+                    <p>La start-up du futur dédiée à l'alliance de l'intelligence artificielle et de l'empathie humaine pour des équipes épanouies.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Produit</h4>
+                    <ul>
+                        <li><a href="#vision">La Vision</a></li>
+                        <li><a href="#demo">Démo Nova</a></li>
+                        <li><a href="#dashboard">Simulateur</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Éthique</h4>
+                    <ul>
+                        <li><a href="#ethique">Charte IA</a></li>
+                        <li><a href="#ethique">Chevalier & Dejoux</a></li>
+                        <li><a href="#">RGPD & Sécurité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Partenaires</a></li>
+                        <li><a href="#">Presse</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <span>&copy; 2026 Human AI RH. Projet fictif de démonstration de start-up du futur.</span>
+                <span>Développé avec passion pour l'humain.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
